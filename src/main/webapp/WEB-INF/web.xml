@@ -1,0 +1,70 @@
+<web-app>
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.cdms.servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>IncidentServlet</servlet-name>
+        <servlet-class>com.cdms.servlet.IncidentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>IncidentServlet</servlet-name>
+        <url-pattern>/incidents</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AddIncidentServlet</servlet-name>
+        <servlet-class>com.cdms.servlet.AddIncidentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddIncidentServlet</servlet-name>
+        <url-pattern>/addIncident</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ListIncidentsServlet</servlet-name>
+        <servlet-class>com.cdms.servlet.ListIncidentsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ListIncidentsServlet</servlet-name>
+        <url-pattern>/listIncidents</url-pattern>
+    </servlet-mapping>
+
+    <!-- New Servlets for Edit/Update/Delete -->
+    <servlet>
+        <servlet-name>EditIncidentServlet</servlet-name>
+        <servlet-class>com.cdms.servlet.EditIncidentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EditIncidentServlet</servlet-name>
+        <url-pattern>/editIncident</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateIncidentServlet</servlet-name>
+        <servlet-class>com.cdms.servlet.UpdateIncidentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateIncidentServlet</servlet-name>
+        <url-pattern>/updateIncident</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteIncidentServlet</servlet-name>
+        <servlet-class>com.cdms.servlet.DeleteIncidentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteIncidentServlet</servlet-name>
+        <url-pattern>/deleteIncident</url-pattern>
+    </servlet-mapping>
+
+    <!-- Welcome file -->
+    <welcome-file-list>
+        <welcome-file>login.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>
